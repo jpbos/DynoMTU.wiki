@@ -9,9 +9,35 @@ The USB Shield simply attaches to the Arduino as shown
 
 ## Step 2: Preparing the PS3 Bluetooth Library in the Arduino IDE
 
-First Download the USB_Host_Shield_2.0 .zip library from the this repository. (Originally developed by [circuitsathome.com](http://www.circuitsathome.com))
+First the USB_Host_Shield_2.0 .zip library was downloaded from the this repository. (Originally developed by [circuitsathome.com](http://www.circuitsathome.com))
 
-Next, in the Arduino IDE go to Sketch -> Include Library -> Add .zip Library
+Next, the library was added in the Arduino IDE by clicking Sketch -> Include Library -> Add .zip Library
 Then select the USB_Host_Shield_2.0 library from your downloads
 
-## Step 3:
+## Step 3: Preparing the Host Shield
+
+Before the dongle can communicate with the PS3 controller, the Host Shield must know the PS3 master address and the dongle address.
+
+The dongle was plugged into the Host Shield. Next, the Arduino was connected to a computer via USB. Next, the example sketch was uploaded from the library perviously installed just installed. This is done through File -> Examples -> USB_Host_Shield_2.0 -> Bluetooth ->PS3BT
+
+Next, the upload button was pressed. After the sketch was uploaded, the status can be checked in the Serial window which is found by pressing the magnifying glass in the top right corner. Note the baud rate will need to be changed to 115200.
+
+The Host shield should now have the dongle address. Next, the dongle was disconnected and the PS3 controller was plugged into the Host Shield. 
+
+The Host Shield should now have both the dongle and the PS3 addresses. PS3 controller was unplugged and the dongle was plugged in. The PS3 controller was connected to the dongle by pressing the PS button. The lights should flash and eventually the 1 light should remain lit. This means the controller was successfully connected.
+
+## Step 4 Observing the Original RC Receiver Pulse Width Modulation Outputs (PWM).
+This step's goal is to observe the original pulse waves the receiver sends to the steering servo and the Electronic Speed Controller (ESC) so the pulses can be closely replicated by the Arduino.
+
+3 states were observed for both the steering servo and the ESC.
+ESC: normal, full throttle, full reverse
+steering servo: normal, full right, full left
+
+An oscilloscope was used to capture these images of the waveforms.
+
+## Step 5 Uploading the RC code to the Arduino
+
+Now that the PS3 controller can communicate with the Arduino through the USB Host Shield, the code to control the Arduino can be uploaded. The code can be found in a text file on this repository.
+
+A new sketch was created and the code was copy-pasted and uploaded.
+
