@@ -64,3 +64,18 @@ Full Reverse:  (.960/16) * 3.2625 = .19575 V
 Resting:       (1.48/20) * 4.40 = .3256 V  
 Maximum:       (2.42/20) * 4.40 = .5324 V  
 Minimum:       (.560/20) * 4.40 = .1232 V
+
+### Comparison
+The Original RC signals were compared to the Arduino Signals and it became clear the code would have to be adjusted to control the RC car well.  
+
+##Step 8: Best fitting the code
+The code was revisited and through trial and error was modified several times to best fit the original RC PWM signals. The resulting code was uploaded to the repository under PS3BlueToothRevised.txt. The resulting output voltages are as follows:  
+Steering:  
+Resting:       (1.40/16) * 4.4 = .285469 V  
+Full Left:     (1.78/16) * 4.4 = .362953 V  
+Full Right:    (1.04/16) * 4.4 = .212063 V
+
+ESC:  
+Resting:       (1.48/16) * 4.4 = .301781 V  
+Full Throttle: (1.78/16) * 4.4 = .403734 V  
+Full Reverse:  (.960/16) * 4.4 = .19575 V  
