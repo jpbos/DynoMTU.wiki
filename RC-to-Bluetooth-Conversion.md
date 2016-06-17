@@ -41,3 +41,8 @@ Now that the PS3 controller can communicate with the Arduino through the USB Hos
 
 A new sketch was created and the code was copy-pasted and uploaded.
 
+## Step 6 Observe the Arduino PWM
+In a repeat of step four but this time for the Arduino, the same three cases were used.
+
+The oscilloscope recorded the following waveforms:
+
