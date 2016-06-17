@@ -59,4 +59,8 @@ Full Right:    (1.04/16) * 3.2625 = .212063 V
 ESC:  
 Resting:       (1.48/16) * 3.2625 = .301781 V  
 Full Throttle: (1.78/16) * 3.2625 = .403734 V  
-Full Reverse:  (.960/16) * 3.2625 = .19575 V
+Full Reverse:  (.960/16) * 3.2625 = .19575 V  
+### Arduino PWM Signals  
+Resting:       (1.48/20) * 4.40 = .3256 V  
+Maximum:       (2.42/20) * 4.40 = .5324 V  
+Minimum:       (.560/20) * 4.40 = .1232 V
