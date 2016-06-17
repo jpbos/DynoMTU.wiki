@@ -47,7 +47,8 @@ In a repeat of step four but this time for the Arduino, the original code maps t
 The oscilloscope recorded the following waveforms:
 
 ## Step 7 Calculating Vout of the PWM signals
-In order to determine if the Arduino PWM signals will be effective at controlling the RC car, the output voltage of the signals were calculated. Output voltage is given by this equation Vout= (Time on(ms)/period(ms))*Amplitude(V).
+In order to determine if the Arduino PWM signals will be effective at controlling the RC car, the output voltage of the signals were calculated. Output voltage is given by this equation 
+Vout= (Time on(ms)/period(ms))*Amplitude(V).
 
 ### RC PWM signals:
 Steering:  
