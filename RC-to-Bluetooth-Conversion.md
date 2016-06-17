@@ -1,4 +1,4 @@
-
+``
 The goal is to use an Arduino, a USB host shield, and a Bluetooth dongle to control an RC car from a PS3 controller. To do this an RC car, Arduino Uno, USB host shield, Bluetooth dongle, PS3 controller, 9V battery, and a 9V clip to 2.1 mm plug will be required.
 
 
@@ -50,15 +50,7 @@ The oscilloscope recorded the following waveforms:
 In order to determine if the Arduino PWM signals will be effective at controlling the RC car, the output voltage of the signals were calculated. Output voltage is given by this equation Vout= (Time on(ms)/period(ms))*Amplitude(V).
 
 ### RC PWM signals:
-
-
-Steering:
-
-
-Resting (1.4/16)*3.2625 = .285469
-
-
-Resting (1.4/16)*3.2625 = .285469
-
-
-Resting (1.4/16)*3.2625 = .285469
+Steering:  
+Resting (1.4/16)*3.2625 = .285469  
+Resting (1.4/16)*3.2625 = .285469  
+Resting (1.4/16)*3.2625 = .285469  
