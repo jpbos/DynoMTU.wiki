@@ -42,7 +42,15 @@ Now that the PS3 controller can communicate with the Arduino through the USB Hos
 A new sketch was created and the code was copy-pasted and uploaded.
 
 ## Step 6 Observe the Arduino PWM
-In a repeat of step four but this time for the Arduino, the same three cases were used.
+In a repeat of step four but this time for the Arduino, the original code maps the analog stick to the same waveform so specifying between ESC and steering servo is not necessary.
 
 The oscilloscope recorded the following waveforms:
 
+## Step 7 Calculating Vout of the PWM signals
+In order to determine if the Arduino PWM signals will be effective at controlling the RC car, the output voltage of the signals were calculated. Output voltage is given by this equation Vout= (Time on(ms)/period(ms))*Amplitude(V).
+
+### RC PWM signals:
+Steering:
+Resting (1.4/16)*3.2625 = .285469
+Resting (1.4/16)*3.2625 = .285469
+Resting (1.4/16)*3.2625 = .285469
