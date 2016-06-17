@@ -52,6 +52,9 @@ Vout= (Time on(ms)/period(ms))*Amplitude(V).
 
 ### RC PWM signals:
 Steering:  
-Resting (1.4/16) x 3.2625 = .285469 V  
-Full Left (1.78/16) x 3.2625 = .362953 V  
-Full Right (1.04/16) x 3.2625 = .212063 V  
+Resting (1.4/16) * 3.2625 = .285469 V  
+Full Left (1.78/16) * 3.2625 = .362953 V  
+Full Right (1.04/16) * 3.2625 = .212063 V
+
+ESC:  
+Resting: 
