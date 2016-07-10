@@ -5,7 +5,7 @@ The goal is to use an Arduino, a USB host shield, and a Bluetooth dongle to cont
 ## Step 1: Mounting the USB Shield to the Arduino
 
 The USB Shield simply attaches to the Arduino as shown
-(image)
+![](https://postimg.org/image/8yq7oeptt/)
 
 ## Step 2: Preparing the PS3 Bluetooth Library in the Arduino IDE
 
@@ -80,4 +80,8 @@ Resting:       (1.46/20) * 4.4 = .3212 V
 Full Throttle: (2.0/20) * 4.4 = .44 V  
 Full Reverse:  (.936/20) * 4.4 = .20592 V  
 
-The RC to Bluetooth conversion is now complete.
+##Step 9: Wiring the Arduino to the ESC and the steering servo
+The Arduino was wired per this schematic
+
+##Step 10: Creating a mounting plate for the Arduino and battery
+A plexiglass piece was attached to the top of the RC car to mount the Arduino and 9v battery
