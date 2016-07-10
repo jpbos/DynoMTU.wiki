@@ -82,8 +82,11 @@ Full Reverse:  (.936/20) * 4.4 = .20592 V
 
 ##Step 9: Wiring the Arduino to the ESC and the steering servo
 The Arduino was wired per this schematic
-![](https://s31.postimg.org/caq5p10xn/schematic.png)
+
+![](https://s31.postimg.org/9opszf5jf/schematic.png)
+
 here is a picture of the real life model
+
 ![](https://s32.postimg.org/oxpdnzprp/IMG_0434_1.jpg)
 ##Step 10: Creating a mounting plate for the Arduino and battery
 A plexiglass piece was attached to the top of the RC car to mount the Arduino and 9v battery
