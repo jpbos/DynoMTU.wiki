@@ -1,5 +1,6 @@
 
 The goal is to use an Arduino, a USB host shield, and a Bluetooth dongle to control an RC car from a PS3 controller. To do this an RC car, Arduino Uno, USB host shield, Bluetooth dongle, PS3 controller, 9V battery, and a 9V clip to 2.1 mm plug will be required.
+![](https://s31.postimg.org/we72mmdnf/IMG_0464_1.jpg)
 
 
 ## Step 1: Mounting the USB Shield to the Arduino
@@ -82,6 +83,8 @@ Full Reverse:  (.936/20) * 4.4 = .20592 V
 
 ##Step 9: Wiring the Arduino to the ESC and the steering servo
 The Arduino was wired per this schematic
-
+![](https://s31.postimg.org/caq5p10xn/schematic.png)
+here is a picture of the real life model
+![](https://s32.postimg.org/oxpdnzprp/IMG_0434_1.jpg)
 ##Step 10: Creating a mounting plate for the Arduino and battery
 A plexiglass piece was attached to the top of the RC car to mount the Arduino and 9v battery
