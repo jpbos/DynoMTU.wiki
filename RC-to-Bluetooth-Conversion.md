@@ -34,7 +34,8 @@ This step's goal is to observe the original pulse waves the receiver sends to th
 ESC: normal, full throttle, full reverse
 steering servo: normal, full right, full left
 
-An oscilloscope was used to capture these images of the waveforms.
+An oscilloscope was used to capture these images of the waveforms. Below is an example capture of the resting waveform for the ESC.
+![](https://s32.postimg.org/edz94bajp/Orig_Period_and_Amp.png)
 
 ## Step 5 Uploading the RC code to the Arduino
 
