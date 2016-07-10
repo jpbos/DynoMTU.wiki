@@ -5,7 +5,7 @@ The goal is to use an Arduino, a USB host shield, and a Bluetooth dongle to cont
 ## Step 1: Mounting the USB Shield to the Arduino
 
 The USB Shield simply attaches to the Arduino as shown
-![](https://postimg.org/image/8yq7oeptt/)
+![](https://s32.postimg.org/5f49yln45/IMG_0469_1.jpg)
 
 ## Step 2: Preparing the PS3 Bluetooth Library in the Arduino IDE
 
